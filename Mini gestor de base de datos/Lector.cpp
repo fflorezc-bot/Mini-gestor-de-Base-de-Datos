@@ -15,7 +15,6 @@ bool Lector::leerArchivo(string ruta) {
 
     string linea;
 
-    // Saltar encabezado
     getline(archivo, linea);
 
     while (getline(archivo, linea)) {
@@ -37,7 +36,6 @@ void Lector::crearRegistros() {
         stringstream separador(lineas[i]);
         bool correcta = true;
 
-        // Leer las 8 columnas
         for (int j = 0; j < 8; j++) {
             if (!getline(separador, campos[j], '\t')) {
                 correcta = false;
